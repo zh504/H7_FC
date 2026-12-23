@@ -1,0 +1,16 @@
+# KiCad-generated files and directories.
+.history/
+*-backups/
+_autosave-*
+fp-info-cache
+~*
+*.[lL][cC][kK]
+*-bak
+*.bak
+*.[kK][iI][cC][aA][dD]_[pP][rR][lL]
+*.mine
+*.mine.[0-9]
+*.mine.[0-9][0-9]
+*.theirs
+*.theirs.[0-9]
+*.theirs.[0-9][0-9]

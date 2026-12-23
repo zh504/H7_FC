@@ -1,0 +1,5 @@
+# KiCad design files use custom merge drivers.
+*.kicad_pcb merge=kicad-pcb
+*.kicad_sch merge=kicad-sch
+*.kicad_sym merge=kicad-sym-lib
+*.kicad_mod merge=kicad-fp
