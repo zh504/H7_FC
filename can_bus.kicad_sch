@@ -478,6 +478,253 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "lcsc_imported:PESD2CANFD24V-TR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PESD2CANFD24V-TR"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc_footprints:C552486_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407251001_Nexperia-PESD2CANFD24V-TR_C552486.pdf"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PESD2CANFD24V-TR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C552486"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Nexperia(安世)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PESD2CANFD24V-TR_1_1"
+				(polyline
+					(pts
+						(xy -4.318 2.54) (xy -2.54 0) (xy -0.762 2.54) (xy -4.318 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.318 0.508) (xy -3.556 0) (xy -1.524 0) (xy -0.762 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -2.54) (xy -2.54 0) (xy -4.318 -2.54) (xy -0.762 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.54) (xy 2.54 0) (xy 4.318 2.54) (xy 0.762 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 1.524 0) (xy 3.556 0) (xy 4.318 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.318 -2.54) (xy 2.54 0) (xy 0.762 -2.54) (xy 4.318 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -5.08 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "lcsc_imported:TJA1051TK/3,118"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1347,10 +1594,22 @@
 		)
 	)
 	(junction
+		(at 135.89 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "300cbdf4-2fa9-4e5b-ae65-0dde8c48b094")
+	)
+	(junction
 		(at 156.21 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30434a8d-c084-4d05-bc6e-608deff870d8")
+	)
+	(junction
+		(at 140.97 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "58940223-82e1-4589-8532-8598c9490fb0")
 	)
 	(junction
 		(at 102.87 88.9)
@@ -1390,6 +1649,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 110.49) (xy 130.81 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04cc0e7e-7933-4f0e-be0b-aa907716ad13")
+	)
+	(wire
+		(pts
 			(xy 156.21 114.3) (xy 144.78 114.3)
 		)
 		(stroke
@@ -1420,6 +1689,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 110.49) (xy 135.89 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22bf21a0-8d37-45e6-abc0-009b6572bee2")
+	)
+	(wire
+		(pts
 			(xy 156.21 114.3) (xy 156.21 113.03)
 		)
 		(stroke
@@ -1427,6 +1706,16 @@
 			(type default)
 		)
 		(uuid "28516ef2-6065-44d3-963c-295c1ec81749")
+	)
+	(wire
+		(pts
+			(xy 140.97 101.6) (xy 140.97 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2867e457-3603-4ea1-a7cc-ad25f145a97d")
 	)
 	(wire
 		(pts
@@ -1640,7 +1929,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 101.6) (xy 144.78 101.6)
+			(xy 130.81 101.6) (xy 140.97 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1740,13 +2029,33 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 110.49) (xy 130.81 110.49)
+			(xy 144.78 110.49) (xy 135.89 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cc15357e-14cf-4171-98eb-e769dd270f78")
+	)
+	(wire
+		(pts
+			(xy 140.97 101.6) (xy 144.78 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce0ee580-d30e-49a3-9075-3c5d80333836")
+	)
+	(wire
+		(pts
+			(xy 138.43 132.08) (xy 138.43 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d68d23df-ab86-46c4-92a9-70119c232790")
 	)
 	(wire
 		(pts
@@ -1830,6 +2139,84 @@
 			(justify right)
 		)
 		(uuid "c179e3fe-437f-4dad-a5ff-03d5fc16e7fe")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 138.43 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1efbd621-4b77-4c09-a9fd-00b5d844223a")
+		(property "Reference" "#PWR0103"
+			(at 138.43 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 138.43 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 138.43 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28775f28-14a1-4936-9ba5-0c09b6e91ac9")
+		)
+		(instances
+			(project "H7_FC"
+				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
@@ -1957,7 +2344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 154.432 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -2000,6 +2387,113 @@
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
 					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:PESD2CANFD24V-TR")
+		(at 138.43 121.92 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2ddf0168-3079-43e5-977f-c4ac6c5d1084")
+		(property "Reference" "D4"
+			(at 143.51 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PESD2CANFD24V-TR"
+			(at 143.51 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C552486_SOT-23-3_L2_9-W1_3-P1_90-LS2_4-BR"
+			(at 138.43 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407251001_Nexperia-PESD2CANFD24V-TR_C552486.pdf"
+			(at 140.716 122.047 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PESD2CANFD24V-TR"
+			(at 138.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C552486"
+			(at 138.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia(安世)"
+			(at 138.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69d29101-e989-4406-96f7-b069aac3bbb9")
+		)
+		(pin "2"
+			(uuid "9d618ae1-e179-487a-b68d-43a7a9fcbc3d")
+		)
+		(pin "3"
+			(uuid "fc7ab933-dbad-45a6-b9c2-e35f78f28de3")
+		)
+		(instances
+			(project "H7_FC"
+				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -2666,7 +3160,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 101.9048 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2825,7 +3319,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 110.1852 87.63 0)
 			(hide yes)
 			(show_name no)

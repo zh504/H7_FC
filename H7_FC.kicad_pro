@@ -866,7 +866,7 @@
         "uuid": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
       }
     ],
-    "used_designators": "#PWR1-99,C1-54,Card1,D1-5,FB1,H1-4,J1-3,JP1,L1,LED1-2,R1-35,RF1,SW1-4,U1-25,USB1,USBC1,X1-3,Y1-3",
+    "used_designators": "#PWR1-103,C1-55,Card1,D1-5,FB1,H1-4,J1-3,JP1,L1-2,LED1-2,R1-35,RF1,SW1-4,U1-25,USB1,USBC1,X1-3,Y1-3",
     "variants": []
   },
   "sheets": [
