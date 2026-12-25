@@ -1842,7 +1842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26c22ebd-e5ad-4491-b14b-59a3a3facb8e")
-		(property "Reference" "JP1"
+		(property "Reference" "JP701"
 			(at 158.242 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1918,7 +1918,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
-					(reference "JP1")
+					(reference "JP701")
 					(unit 1)
 				)
 			)
@@ -1935,7 +1935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bd0ec01-b9c0-4ca5-ab9a-1ff66f60d09a")
-		(property "Reference" "R29"
+		(property "Reference" "R701"
 			(at 157.734 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1999,7 +1999,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
-					(reference "R29")
+					(reference "R701")
 					(unit 1)
 				)
 			)
@@ -2327,7 +2327,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88edf693-5186-463f-8f78-d057c415ee5a")
-		(property "Reference" "U21"
+		(property "Reference" "U702"
 			(at 191.77 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2425,7 +2425,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
-					(reference "U21")
+					(reference "U702")
 					(unit 1)
 				)
 			)
@@ -2442,7 +2442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a133a1be-44e4-45ef-acb8-2a838984f238")
-		(property "Reference" "U22"
+		(property "Reference" "U701"
 			(at 123.444 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2549,7 +2549,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
-					(reference "U22")
+					(reference "U701")
 					(unit 1)
 				)
 			)
@@ -2644,7 +2644,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d377eede-37ff-483b-b6f9-c7ddb50123ce")
-		(property "Reference" "C45"
+		(property "Reference" "C701"
 			(at 100.076 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2708,7 +2708,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
-					(reference "C45")
+					(reference "C701")
 					(unit 1)
 				)
 			)
@@ -2803,7 +2803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1cf8714-77ef-4bab-b3b4-1c04106b9480")
-		(property "Reference" "C52"
+		(property "Reference" "C702"
 			(at 112.014 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2867,7 +2867,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/5a7b23b8-14e1-4c05-88d9-891cb9ce0271"
-					(reference "C52")
+					(reference "C702")
 					(unit 1)
 				)
 			)

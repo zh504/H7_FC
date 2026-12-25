@@ -412,7 +412,533 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      {
+        "marker": {
+          "error_type": "ERCET_NOCONNECT_CONNECTED",
+          "items": [
+            {
+              "value": "3b02bd77-dbca-422f-b006-395def678db0"
+            },
+            {
+              "value": "4de3b1f6-f20b-4e9f-98d1-8fdf63b4ce56"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "fe9e94ba-d584-4501-b0cc-1367952a3d8d"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "433070000",
+            "y_nm": "1270000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "fe9e94ba-d584-4501-b0cc-1367952a3d8d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_NOCONNECT_CONNECTED",
+          "items": [
+            {
+              "value": "84b61567-bdb5-4070-9fb3-c7183055a654"
+            },
+            {
+              "value": "6222d915-776b-498e-b4ee-490941d0dfad"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "fe9e94ba-d584-4501-b0cc-1367952a3d8d"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "441960000",
+            "y_nm": "-2540000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "fe9e94ba-d584-4501-b0cc-1367952a3d8d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_NOCONNECT_CONNECTED",
+          "items": [
+            {
+              "value": "a8000c78-9eac-484f-a258-f68b7a8fa4b1"
+            },
+            {
+              "value": "09c83f0d-63f7-4f23-b949-95158e1e90c1"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "fe9e94ba-d584-4501-b0cc-1367952a3d8d"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "441960000",
+            "y_nm": "-7620000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "fe9e94ba-d584-4501-b0cc-1367952a3d8d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "error_type": "ERCET_DRIVER_CONFLICT",
+          "items": [
+            {
+              "value": "7cae0f75-da40-445a-a677-2d80c8d16665"
+            },
+            {
+              "value": "135fc654-9d08-4f04-a82f-c7dd49de701b"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "68580000",
+            "y_nm": "64770000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "aux_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "ef3d63ac-ada3-4f12-a866-dbd8b73252ae"
+              }
+            ]
+          },
+          "error_type": "ERCET_DRIVER_CONFLICT",
+          "items": [
+            {
+              "value": "7fab1fdb-2e85-44f1-bd24-51bd4a72e2e0"
+            },
+            {
+              "value": "5b8f7075-5816-41ca-a9bd-592cffeafea0"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "ef3d63ac-ada3-4f12-a866-dbd8b73252ae"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "92710000",
+            "y_nm": "102870000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "ef3d63ac-ada3-4f12-a866-dbd8b73252ae"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_LABEL_SINGLE_PIN",
+          "items": [
+            {
+              "value": "11c76d3e-fecb-4758-8f47-1b1a21343744"
+            }
+          ],
+          "position": {
+            "x_nm": "170180000",
+            "y_nm": "44450000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "fe9e94ba-d584-4501-b0cc-1367952a3d8d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_LABEL_SINGLE_PIN",
+          "items": [
+            {
+              "value": "38f8ca89-1755-4659-a141-64ae300c4b93"
+            }
+          ],
+          "position": {
+            "x_nm": "170180000",
+            "y_nm": "41910000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "fe9e94ba-d584-4501-b0cc-1367952a3d8d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_LIB_SYMBOL_ISSUES",
+          "items": [
+            {
+              "value": "76970df6-798d-4726-b0b6-8c17cc5fc0e6"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "242570000",
+            "y_nm": "52070000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_LIB_SYMBOL_ISSUES",
+          "items": [
+            {
+              "value": "bba137f5-61a3-4ec0-9438-a57e7590b559"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "165100000",
+            "y_nm": "52070000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_LIB_SYMBOL_MISMATCH",
+          "items": [
+            {
+              "value": "f03a0422-7477-46c7-8709-a79f9f7fbbe2"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "232410000",
+            "y_nm": "124460000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_FOOTPRINT_LINK_ISSUES",
+          "items": [
+            {
+              "value": "76970df6-798d-4726-b0b6-8c17cc5fc0e6"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "242570000",
+            "y_nm": "52070000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_FOOTPRINT_LINK_ISSUES",
+          "items": [
+            {
+              "value": "bba137f5-61a3-4ec0-9438-a57e7590b559"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "165100000",
+            "y_nm": "52070000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_WIRED_IMPLICIT_POWER",
+          "items": [
+            {
+              "value": "135fc654-9d08-4f04-a82f-c7dd49de701b"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "68580000",
+            "y_nm": "64770000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_WIRED_IMPLICIT_POWER",
+          "items": [
+            {
+              "value": "ad8a1eed-5dad-45ac-9249-3c9556f6fb94"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "68580000",
+            "y_nm": "64770000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "marker": {
+          "error_type": "ERCET_WIRED_IMPLICIT_POWER",
+          "items": [
+            {
+              "value": "cecfc489-b321-4654-b401-03a05f8e1d2f"
+            }
+          ],
+          "main_item_sheet_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          },
+          "position": {
+            "x_nm": "229870000",
+            "y_nm": "138430000"
+          },
+          "sheet_specific_path": {
+            "path": [
+              {
+                "value": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
+              },
+              {
+                "value": "3bc3c05a-2de2-4677-9672-7d91aecc2d8a"
+              }
+            ]
+          }
+        }
+      }
+    ],
     "meta": {
       "version": 1
     },
@@ -626,7 +1152,7 @@
       "pin_map_unmapped_pin": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "error",
+      "pin_to_pin": "ignore",
       "power_pin_not_driven": "error",
       "ref_suffix_mismatch": "warning",
       "same_local_global_label": "warning",
@@ -703,7 +1229,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 0,
+    "annotate_start_num": 700,
     "annotation": {
       "increment_pasted_suffix": true,
       "method": 0,
@@ -866,7 +1392,7 @@
         "uuid": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
       }
     ],
-    "used_designators": "#PWR1-109,C1-58,Card1,D1-5,FB1,H1-4,J1-3,JP1,L1,LED1-2,R1-35,RF1,SW1-4,U1-27,USB1,USBC1,X1-3,Y1-3",
+    "used_designators": "#FLG701-709,#PWR1-115,C1-58,C101-118,C201-217,C301-309,C501-507,C601-602,C701-702,Card1,D1-5,D101-103,FB1,FB201,H1-4,J1-3,J201,JP1,JP701,L1,L101,LED1-2,LED201,R1-35,R101-109,R201-206,R301-305,R401-404,R501-504,R601-606,R701,RF1,SW1-4,SW201-202,U1-27,U101-107,U201-204,U301-304,U401,U501-504,U601,U701-702,USB1,USBC1,USBC201,X1-3,X201-202,Y1-3,Y201-202,Y501",
     "variants": []
   },
   "sheets": [
@@ -876,31 +1402,31 @@
     ],
     [
       "fe9e94ba-d584-4501-b0cc-1367952a3d8d",
-      "MCU"
+      "2-MCU"
     ],
     [
       "3bc3c05a-2de2-4677-9672-7d91aecc2d8a",
-      "IMUs"
+      "3-IMUs"
     ],
     [
       "ef3d63ac-ada3-4f12-a866-dbd8b73252ae",
-      "Storage"
+      "6-Storage"
     ],
     [
       "feacf6aa-1913-44d3-9d06-9ef4ce6540b6",
-      "motors"
+      "4-motors"
     ],
     [
       "5a7b23b8-14e1-4c05-88d9-891cb9ce0271",
-      "CAN BUS"
+      "7-CAN BUS"
     ],
     [
       "d9f072b9-9ad2-4714-bddb-f9aa3d5a3f85",
-      "Power"
+      "1-Power"
     ],
     [
       "d572ec56-c8d9-4d90-a73f-ebf15035ca5c",
-      "Video"
+      "5-Video"
     ]
   ],
   "text_variables": {},

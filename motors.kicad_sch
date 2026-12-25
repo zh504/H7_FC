@@ -967,7 +967,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03675ae9-e107-4f23-9213-ce3370681bfb")
-		(property "Reference" "U23"
+		(property "Reference" "U401"
 			(at 144.78 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1077,7 +1077,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/feacf6aa-1913-44d3-9d06-9ef4ce6540b6"
-					(reference "U23")
+					(reference "U401")
 					(unit 1)
 				)
 			)
@@ -1250,7 +1250,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a077914-d029-4b68-935c-499bbf9a0379")
-		(property "Reference" "R34"
+		(property "Reference" "R403"
 			(at 119.38 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1312,7 +1312,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/feacf6aa-1913-44d3-9d06-9ef4ce6540b6"
-					(reference "R34")
+					(reference "R403")
 					(unit 1)
 				)
 			)
@@ -1329,7 +1329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d764fdb6-afd2-4bca-993e-0cb9ddd59fd2")
-		(property "Reference" "R32"
+		(property "Reference" "R401"
 			(at 119.38 73.914 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1391,7 +1391,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/feacf6aa-1913-44d3-9d06-9ef4ce6540b6"
-					(reference "R32")
+					(reference "R401")
 					(unit 1)
 				)
 			)
@@ -1408,7 +1408,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dfb54908-ad6b-49b1-9491-dcb378754660")
-		(property "Reference" "R33"
+		(property "Reference" "R402"
 			(at 119.38 76.454 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1470,7 +1470,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/feacf6aa-1913-44d3-9d06-9ef4ce6540b6"
-					(reference "R33")
+					(reference "R402")
 					(unit 1)
 				)
 			)
@@ -1487,7 +1487,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e707c86c-0ea7-4f3e-ae1b-21471ad8aa67")
-		(property "Reference" "R35"
+		(property "Reference" "R404"
 			(at 119.38 81.534 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1549,7 +1549,7 @@
 		(instances
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/feacf6aa-1913-44d3-9d06-9ef4ce6540b6"
-					(reference "R35")
+					(reference "R404")
 					(unit 1)
 				)
 			)
