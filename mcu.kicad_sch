@@ -7007,7 +7007,7 @@
 		)
 		(uuid "83089e9b-ce1f-414a-9519-67385b55685b")
 	)
-	(text "C10 & C11(load capacitance) =\n(osc. load capacitance - osc stray capacitance) * 2\nC stray ~ 3 -> 5\nC1 = (10-5) * 2 = 10pF\nC2 = (10-4) * 2 = 12pF\nC3 = (10-3) * 2 = 14pF\nThis Crystal i choosed has a load capacitance of 10pF"
+	(text "C10 & C11(load capacitance) =\n(osc. load capacitance - osc stray capacitance) * 2\nC stray ~ 3 -> 5\nC1 = (12-5) * 2 = 14pF\nC2 = (12-4) * 2 = 16pF\nC3 = (12-3) * 2 = 18pF\nThis Crystal i choosed has a load capacitance of 10pF"
 		(exclude_from_sim no)
 		(at 14.224 23.368 0)
 		(effects
@@ -14456,6 +14456,16 @@
 		)
 		(uuid "03b7eaf2-8aeb-45f8-965d-a027e80e661e")
 	)
+	(label "VCAP2"
+		(at 110.49 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0772f46b-afa7-4bbc-80e5-118e8c1aa2e3")
+	)
 	(label "swclk"
 		(at 35.56 144.78 0)
 		(effects
@@ -14715,6 +14725,16 @@
 			(justify right bottom)
 		)
 		(uuid "c4aed690-5019-40e6-9ad0-b0ef94997003")
+	)
+	(label "VCAP1"
+		(at 110.49 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3a380dd-c9c4-4807-b721-556980a776f6")
 	)
 	(label "RC_RX"
 		(at 184.15 83.82 0)
@@ -16459,7 +16479,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "14pF"
+		(property "Value" "18pF"
 			(at 49.53 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17817,7 +17837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
 			(at 39.37 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -17872,7 +17892,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C112972"
+		(property "LCSC" "C2965579"
 			(at 39.37 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -21061,7 +21081,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "14pF"
+		(property "Value" "18pF"
 			(at 30.48 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
