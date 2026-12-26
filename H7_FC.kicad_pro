@@ -257,10 +257,10 @@
         "min_silk_clearance": 0.0,
         "min_silk_line_width": 0.08,
         "min_text_height": 0.8,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.1,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -1203,6 +1203,15 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "diff_pair_gap": 0.2032,
+        "diff_pair_width": 0.2906,
+        "name": "USB_90",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -1212,7 +1221,24 @@
     "net_chain_netclasses": {},
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "USB_90",
+        "pattern": "/2-MCU/D+"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "/2-MCU/D-"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "/2-MCU/USB_D-"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "/2-MCU/USB_D+"
+      }
+    ]
   },
   "pcbnew": {
     "find_by_properties": {
@@ -1311,13 +1337,109 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MF",
+          "name": "MF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PATREV",
+          "name": "PATREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Price",
+          "name": "Price",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purchase-URL",
+          "name": "Purchase-URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SnapEDA_Link",
+          "name": "SnapEDA_Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Check_prices",
+          "name": "Check_prices",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Availability",
+          "name": "Availability",
+          "show": false
         }
       ],
       "filter_scope": "reference",
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -1392,7 +1514,7 @@
         "uuid": "bcf0642d-8324-46c5-abd2-d1cb4d5a10f4"
       }
     ],
-    "used_designators": "#FLG701-709,#PWR1-115,C1-58,C101-118,C201-217,C301-309,C501-507,C601-602,C701-702,Card1,D1-5,D101-103,FB1,FB201,H1-4,J1-3,J201,JP1,JP701,L1,L101,LED1-2,LED201,R1-35,R101-109,R201-206,R301-305,R401-404,R501-504,R601-606,R701,RF1,SW1-4,SW201-202,U1-27,U101-107,U201-204,U301-304,U401,U501-504,U601,U701-702,USB1,USBC1,USBC201,X1-3,X201-202,Y1-3,Y201-202,Y501",
+    "used_designators": "#FLG201,#FLG701-709,#PWR1-115,#PWR211-212,#PWR214-215,C1-58,C101-118,C201-220,C301-309,C501-507,C601-602,C701-702,Card1,D1-5,D101-103,FB1,FB201,H1-4,J1-3,J201,JP1,JP701,L1,L101,L201,LED1-2,LED201,R1-35,R101-109,R201-206,R301-305,R401-404,R501-504,R601-606,R701,RF1,SW1-4,SW201-202,U1-27,U101-107,U201-204,U301-304,U401,U501-504,U601,U701-702,USB1,USBC1,USBC201,X1-3,X201-202,Y1-3,Y201-202,Y501",
     "variants": []
   },
   "sheets": [
@@ -1434,29 +1556,7 @@
     "meta": {
       "version": 2
     },
-    "tuning_profiles_impedance_geometric": [
-      {
-        "enable_time_domain_tuning": true,
-        "frequency": 1000000000.0,
-        "layer_entries": [
-          {
-            "bottom_reference_layer": "B.Cu",
-            "delay": 0,
-            "diff_pair_gap": 0,
-            "signal_layer": "F.Cu",
-            "top_reference_layer": "UNDEFINED",
-            "width": 0
-          }
-        ],
-        "model_solder_mask": false,
-        "net_chain_bridge_prop_delay": 0,
-        "profile_name": "yy",
-        "target_impedance": 90.0,
-        "type": 1,
-        "via_overrides": [],
-        "via_prop_delay": 0
-      }
-    ]
+    "tuning_profiles_impedance_geometric": []
   },
   "workspace": {
     "backend": "",

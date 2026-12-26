@@ -5511,6 +5511,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C48986262"
+			(at 121.92 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ba92e0e5-1cd2-4e23-99e6-2c7670487415")
 		)
@@ -5582,6 +5593,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 130.81 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C48986262"
 			(at 130.81 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7562,6 +7584,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C48986262"
+			(at 139.7 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8c0d91b8-2563-4012-ac92-84fe0cf50585")
 		)
@@ -7939,6 +7972,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 26.67 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22367830"
 			(at 26.67 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8688,7 +8732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 209.8548 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8711,6 +8755,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 210.82 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22385335"
 			(at 210.82 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8769,7 +8824,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 254.9652 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8792,6 +8847,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 254 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22385335"
 			(at 254 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9989,7 +10055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 209.8548 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10012,6 +10078,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 210.82 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22385335"
 			(at 210.82 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -10456,7 +10533,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 254.9652 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10479,6 +10556,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 254 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22385335"
 			(at 254 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10615,7 +10703,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 49.8348 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10638,6 +10726,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 50.8 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49210445"
 			(at 50.8 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11040,6 +11139,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 33.02 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22367830"
 			(at 33.02 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11746,6 +11856,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 148.59 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C48986262"
 			(at 148.59 93.98 0)
 			(hide yes)
 			(show_name no)

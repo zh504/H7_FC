@@ -3491,7 +3491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 77.1652 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3778,7 +3778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 70.1548 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3801,6 +3801,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49210445"
 			(at 71.12 107.95 0)
 			(hide yes)
 			(show_name no)
