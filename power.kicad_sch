@@ -934,275 +934,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "lcsc_imported:LM1117DQ3-3_3/TR"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LM1117DQ3-3.3/TR"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "lcsc_footprints:C52204726_WDFN-8_L3_0-W3_0-P0_65-BL-EP"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at -2.286 0.127 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "LM1117DQ3-3.3/TR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C52204726"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "HGSEMI(华冠)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LM1117DQ3-3_3/TR_1_1"
-				(rectangle
-					(start -7.62 10.16)
-					(end 7.62 -10.16)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center -6.35 8.89)
-					(radius 0.381)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin unspecified line
-					(at 10.16 -7.62 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 10.16 7.62 180)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -10.16 -5.08 0)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -10.16 7.62 0)
-					(length 2.54)
-					(name "N/C"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -10.16 -7.62 0)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "lcsc_imported:LMR43620R5RPER"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2976,6 +2707,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Other Voltage regulator option:\nLM1117DQ3-3.3/TR : C52204726"
+		(exclude_from_sim no)
+		(at 181.102 16.256 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1360c9c2-46ec-4af1-9b9e-c0c2fff50c8b")
+	)
 	(text "مصدر فرق جهد 5 فولت للنظام"
 		(exclude_from_sim no)
 		(at 154.432 18.034 0)
@@ -3281,10 +3023,6 @@
 		(uuid "046e8dfa-069e-462f-a2d5-e0aff5af7a19")
 	)
 	(no_connect
-		(at 213.36 -11.43)
-		(uuid "129b784b-89e6-4495-b25f-52c087f9dac8")
-	)
-	(no_connect
 		(at 245.11 91.44)
 		(uuid "1c15c7a8-ccb9-4576-b8cf-32d01052d2d7")
 	)
@@ -3305,44 +3043,12 @@
 		(uuid "4bd43ad0-64d8-4f56-8cf4-9d3112d352af")
 	)
 	(no_connect
-		(at 213.36 -13.97)
-		(uuid "58d2db1a-bce9-402e-9a96-8ed235047799")
-	)
-	(no_connect
-		(at 213.36 -6.35)
-		(uuid "634ab70a-fdd8-48db-8469-fbf416432234")
-	)
-	(no_connect
-		(at 233.68 -21.59)
-		(uuid "650fddd2-56fa-4dfc-8749-dc5e609fcb6b")
-	)
-	(no_connect
-		(at 233.68 -16.51)
-		(uuid "8655941e-f225-44be-b17e-84988005fbeb")
-	)
-	(no_connect
-		(at 213.36 -8.89)
-		(uuid "95a3d7e7-f27c-48b3-a721-cf800028a9db")
-	)
-	(no_connect
-		(at 233.68 -6.35)
-		(uuid "96707944-023f-426b-9bb4-37d5c246e66c")
-	)
-	(no_connect
 		(at 245.11 46.99)
 		(uuid "adf9b5f6-efc8-4f12-88fb-eef2677e3ca1")
 	)
 	(no_connect
-		(at 213.36 -21.59)
-		(uuid "ae6a2742-4246-413a-a97e-7145b6414ece")
-	)
-	(no_connect
 		(at 227.33 44.45)
 		(uuid "af470388-9bf1-4e03-87f4-bd25943ada51")
-	)
-	(no_connect
-		(at 233.68 -19.05)
-		(uuid "dd8f04fa-f17c-48de-929a-96e2f74ca0a1")
 	)
 	(no_connect
 		(at 245.11 41.91)
@@ -5702,129 +5408,6 @@
 			(project "H7_FC"
 				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/d9f072b9-9ad2-4714-bddb-f9aa3d5a3f85"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "lcsc_imported:LM1117DQ3-3_3/TR")
-		(at 223.52 -13.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "1f22ca39-dfa9-429f-a294-3793fefaed04")
-		(property "Reference" "U105"
-			(at 223.52 -29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM1117DQ3-3.3/TR"
-			(at 223.52 -26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C52204726_WDFN-8_L3_0-W3_0-P0_65-BL-EP"
-			(at 223.52 -3.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 221.234 -14.097 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LM1117DQ3-3.3/TR"
-			(at 223.52 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52204726"
-			(at 223.52 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "HGSEMI(华冠)"
-			(at 223.52 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "34e33ef7-5bcd-44a6-9c57-44704f0d9a9e")
-		)
-		(pin "6"
-			(uuid "f00aeddd-02f2-4753-bbed-04abd84a2e3b")
-		)
-		(pin "4"
-			(uuid "cc7ae89e-fe86-4177-a031-83136829766b")
-		)
-		(pin "9"
-			(uuid "cb829500-8544-40c4-8f84-57f24f30335e")
-		)
-		(pin "8"
-			(uuid "d8aa1348-d20e-46b7-ab69-057a1daf3225")
-		)
-		(pin "7"
-			(uuid "b25c3f02-7343-48d5-9ab9-fe6ac814607f")
-		)
-		(pin "5"
-			(uuid "573d9f0f-a271-4dfb-aced-a15c13469470")
-		)
-		(pin "2"
-			(uuid "45ca8a08-58fa-4d9e-a176-becc6006df9b")
-		)
-		(pin "3"
-			(uuid "c0918f9c-dede-4b2f-bd21-eeb8c689768f")
-		)
-		(instances
-			(project "H7_FC"
-				(path "/bcf0642d-8324-46c5-abd2-d1cb4d5a10f4/d9f072b9-9ad2-4714-bddb-f9aa3d5a3f85"
-					(reference "U105")
 					(unit 1)
 				)
 			)
@@ -10774,7 +10357,7 @@
 		(dnp no)
 		(uuid "cd6356ca-adf3-484a-95ad-9ff964232d08")
 		(property "Reference" "R101"
-			(at 57.404 90.17 90)
+			(at 61.722 90.932 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11341,7 +10924,7 @@
 		(dnp no)
 		(uuid "ea444ff2-12a4-48b7-972f-05fb2e2df5fa")
 		(property "Reference" "R104"
-			(at 65.532 92.71 90)
+			(at 71.12 93.726 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11352,7 +10935,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 62.992 91.186 90)
+			(at 62.992 93.726 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

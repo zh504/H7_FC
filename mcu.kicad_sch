@@ -7040,7 +7040,7 @@
 		(uuid "052fa6c3-d3ff-4c03-9c1c-bbc428464c5d")
 	)
 	(junction
-		(at 194.31 127)
+		(at 194.31 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0cc232dc-f989-4a00-be0a-f39e3f720d3b")
@@ -8095,7 +8095,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 127) (xy 198.12 127)
+			(xy 194.31 116.84) (xy 198.12 116.84)
 		)
 		(stroke
 			(width 0)
@@ -8145,7 +8145,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 127) (xy 213.36 127)
+			(xy 218.44 116.84) (xy 213.36 116.84)
 		)
 		(stroke
 			(width 0)
@@ -8182,6 +8182,16 @@
 			(type default)
 		)
 		(uuid "5c1281fe-2193-4f72-9cb2-e72897dca42d")
+	)
+	(wire
+		(pts
+			(xy 194.31 127) (xy 194.31 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5daba817-3816-459b-99c7-13d325314dd2")
 	)
 	(wire
 		(pts
@@ -8222,16 +8232,6 @@
 			(type default)
 		)
 		(uuid "60c248d4-c1b2-4032-8365-d726b65463ee")
-	)
-	(wire
-		(pts
-			(xy 194.31 116.84) (xy 194.31 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60c42fba-be5c-4dce-890b-88f416a2c1d5")
 	)
 	(wire
 		(pts
@@ -8345,7 +8345,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 127) (xy 194.31 127)
+			(xy 185.42 116.84) (xy 194.31 116.84)
 		)
 		(stroke
 			(width 0)
@@ -8735,6 +8735,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 118.11) (xy 194.31 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f42effe-2284-48ce-b1e6-568eea26bcc0")
+	)
+	(wire
+		(pts
 			(xy 130.81 24.13) (xy 130.81 26.67)
 		)
 		(stroke
@@ -8815,7 +8825,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 128.27) (xy 214.63 127)
+			(xy 218.44 113.03) (xy 218.44 116.84)
 		)
 		(stroke
 			(width 0)
@@ -8902,16 +8912,6 @@
 			(type default)
 		)
 		(uuid "b5aa2c10-07f7-4b92-b629-6e8c6203ba4d")
-	)
-	(wire
-		(pts
-			(xy 194.31 125.73) (xy 194.31 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6953a88-4db4-4d34-882f-039cc8b01982")
 	)
 	(wire
 		(pts
@@ -14647,7 +14647,7 @@
 		(uuid "9922c822-140d-4a06-b830-e6f59eff8fa0")
 	)
 	(label "BOOT0"
-		(at 185.42 127 0)
+		(at 185.42 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15532,6 +15532,7 @@
 		)
 		(property "Value" "GND"
 			(at 134.62 177.546 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18428,7 +18429,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 214.63 128.27 0)
+		(at 194.31 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18438,7 +18439,7 @@
 		(dnp no)
 		(uuid "84115a6c-bae3-452e-9281-b83362d6588a")
 		(property "Reference" "#PWR090"
-			(at 214.63 134.62 0)
+			(at 194.31 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18449,7 +18450,8 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 214.63 132.08 0)
+			(at 194.31 130.81 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18459,7 +18461,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 128.27 0)
+			(at 194.31 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18470,7 +18472,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 128.27 0)
+			(at 194.31 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18481,7 +18483,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 214.63 128.27 0)
+			(at 194.31 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20099,7 +20101,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 194.31 116.84 0)
+		(at 218.44 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20109,7 +20111,7 @@
 		(dnp no)
 		(uuid "b6d6a036-cb72-4438-b32e-82cf5434c7c5")
 		(property "Reference" "#PWR093"
-			(at 194.31 120.65 0)
+			(at 218.44 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20120,7 +20122,7 @@
 			)
 		)
 		(property "Value" "+3.3_MCU"
-			(at 194.056 113.284 0)
+			(at 218.186 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20130,7 +20132,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 116.84 0)
+			(at 218.44 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20141,7 +20143,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 116.84 0)
+			(at 218.44 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20152,7 +20154,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 194.31 116.84 0)
+			(at 218.44 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20356,6 +20358,7 @@
 		)
 		(property "Value" "GND"
 			(at 194.31 163.83 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21154,7 +21157,7 @@
 	(symbol
 		(lib_name "TSA343G00-250J2_1")
 		(lib_id "lcsc_imported:TSA343G00-250J2")
-		(at 205.74 127 0)
+		(at 205.74 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21164,7 +21167,7 @@
 		(dnp no)
 		(uuid "f1904a0e-c535-48c4-bf6b-371b361e4ee8")
 		(property "Reference" "SW201"
-			(at 205.74 120.65 0)
+			(at 205.74 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21174,7 +21177,7 @@
 			)
 		)
 		(property "Value" "TSA343G00-250J2"
-			(at 205.74 123.19 0)
+			(at 205.74 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21184,7 +21187,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_footprints:C354946_SW-SMD_L4_0-W2_9-LS5_0"
-			(at 205.74 137.16 0)
+			(at 205.74 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21195,7 +21198,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_BRIGHT-TSA343G00-250J2_C354946.pdf"
-			(at 203.454 126.873 0)
+			(at 203.454 116.713 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21206,7 +21209,7 @@
 			)
 		)
 		(property "Description" "TSA343G00-250J2"
-			(at 205.74 127 0)
+			(at 205.74 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21217,7 +21220,7 @@
 			)
 		)
 		(property "LCSC" "C354946"
-			(at 205.74 127 0)
+			(at 205.74 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21228,7 +21231,7 @@
 			)
 		)
 		(property "Manufacturer" "BRIGHT(博瑞泰)"
-			(at 205.74 127 0)
+			(at 205.74 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
