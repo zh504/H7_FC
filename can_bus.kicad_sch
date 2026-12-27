@@ -2107,6 +2107,26 @@
 		)
 		(uuid "faf3aa59-d768-4a4f-b88e-304498432696")
 	)
+	(label "CANH"
+		(at 130.81 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1bacbbdf-e9c7-4273-88d7-0e277f0f3f0e")
+	)
+	(label "CANL"
+		(at 130.81 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a0818d8-9b9b-481e-891d-5dacf1de5141")
+	)
 	(hierarchical_label "CAN1_RX"
 		(shape bidirectional)
 		(at 104.14 110.49 180)

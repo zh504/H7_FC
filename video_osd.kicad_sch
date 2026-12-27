@@ -4665,6 +4665,16 @@
 		)
 		(uuid "92e571ec-2841-4199-ad2e-e17cc3915a2f")
 	)
+	(label "VOUT"
+		(at 116.84 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8c63ef5-3674-481b-b357-310947a3da49")
+	)
 	(hierarchical_label "OSD_SCK"
 		(shape bidirectional)
 		(at 83.82 62.23 180)
@@ -4961,7 +4971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 124.46 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4994,7 +5004,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C48986262"
+		(property "LCSC" "C2762594"
 			(at 124.46 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -5296,7 +5306,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 121.92 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5329,7 +5339,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C48986262"
+		(property "LCSC" "C2762594"
 			(at 121.92 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -6786,7 +6796,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "None"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C42388749.pdf"
 			(at 101.854 57.023 0)
 			(hide yes)
 			(show_name no)
