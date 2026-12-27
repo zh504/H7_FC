@@ -2109,7 +2109,7 @@
 	)
 	(hierarchical_label "CAN1_RX"
 		(shape bidirectional)
-		(at 104.14 107.95 180)
+		(at 104.14 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2131,7 +2131,7 @@
 	)
 	(hierarchical_label "CAN1_TX"
 		(shape bidirectional)
-		(at 104.14 110.49 180)
+		(at 104.14 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)

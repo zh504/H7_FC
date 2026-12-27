@@ -1057,7 +1057,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 96.52) (xy 172.72 96.52)
+			(xy 181.61 96.52) (xy 172.72 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3071,8 +3071,8 @@
 			"waIvAAAAAAAAAAAAwIRg0RcAAAAAAAAAAABgQvx/B3pjRpzClrAAAAAASUVORK5CYII="
 		)
 	)
-	(label "VDD"
-		(at 177.8 96.52 180)
+	(label "SD_VDD"
+		(at 181.61 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
