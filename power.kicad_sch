@@ -4484,6 +4484,16 @@
 		)
 		(uuid "ff148661-887f-4666-8497-645f11eb6f35")
 	)
+	(label "VCC"
+		(at 58.42 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02b65e16-a843-4744-ae99-43a45deb5eab")
+	)
 	(label "SW_9V"
 		(at 101.6 90.17 0)
 		(effects
@@ -4505,7 +4515,7 @@
 		(uuid "6f42a782-86a5-4c94-b6fc-277eadb9fd72")
 	)
 	(label "SW_5V"
-		(at 86.36 41.91 0)
+		(at 85.09 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4523,6 +4533,16 @@
 			(justify left bottom)
 		)
 		(uuid "d75790f2-d0fd-4d22-93ba-2c8e8f7837f3")
+	)
+	(label "BOOT_5V"
+		(at 85.09 38.1 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "db24c959-30b3-4f81-bd83-95672ff0da1c")
 	)
 	(label "BOOT_9V"
 		(at 101.6 87.63 0)
@@ -6326,7 +6346,7 @@
 		(dnp no)
 		(uuid "4c3ae752-93a8-4b21-97b1-59b4af405944")
 		(property "Reference" "R108"
-			(at 221.234 41.91 90)
+			(at 226.06 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

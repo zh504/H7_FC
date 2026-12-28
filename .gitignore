@@ -14,3 +14,4 @@ fp-info-cache
 *.theirs
 *.theirs.[0-9]
 *.theirs.[0-9][0-9]
+gerbers/
