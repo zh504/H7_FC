@@ -6470,7 +6470,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 44.45) (xy 241.3 44.45)
+			(xy 260.35 41.91) (xy 269.24 41.91)
 		)
 		(stroke
 			(width 0)
@@ -7170,7 +7170,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 41.91) (xy 241.3 41.91)
+			(xy 260.35 44.45) (xy 269.24 44.45)
 		)
 		(stroke
 			(width 0)
@@ -7230,7 +7230,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 44.45) (xy 269.24 44.45)
+			(xy 250.19 41.91) (xy 241.3 41.91)
 		)
 		(stroke
 			(width 0)
@@ -7690,7 +7690,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 41.91) (xy 269.24 41.91)
+			(xy 250.19 44.45) (xy 241.3 44.45)
 		)
 		(stroke
 			(width 0)
@@ -8429,12 +8429,12 @@
 		(uuid "38f8ca89-1755-4659-a141-64ae300c4b93")
 	)
 	(label "USB_D+"
-		(at 241.3 44.45 0)
+		(at 269.24 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "45a21d0d-9c81-4723-b017-2e18c601ca5b")
 	)
@@ -8479,12 +8479,12 @@
 		(uuid "554ab7ae-73bc-468d-ad1a-9743e893210d")
 	)
 	(label "D-"
-		(at 269.24 41.91 180)
+		(at 241.3 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "56c6af71-f848-4e07-911d-2e590f7d3e7f")
 	)
@@ -8509,12 +8509,12 @@
 		(uuid "61a3d121-d769-40b2-b326-cebeedcbd190")
 	)
 	(label "USB_D-"
-		(at 241.3 41.91 0)
+		(at 269.24 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "62d29d5c-7d9c-41e5-b6e6-5b7a9f95087b")
 	)
@@ -8669,12 +8669,12 @@
 		(uuid "e9898f07-4bf7-4a67-a10c-efc891d2ebf5")
 	)
 	(label "D+"
-		(at 269.24 44.45 180)
+		(at 241.3 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "f04fac84-4554-42bf-a716-8d10233e61f9")
 	)

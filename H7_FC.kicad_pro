@@ -309,6 +309,7 @@
         0.0,
         0.15,
         0.2,
+        0.25,
         0.3,
         0.4,
         0.5,
@@ -687,6 +688,14 @@
       {
         "netclass": "USB_90",
         "pattern": "/2-MCU/(D+|D-|USB_D+|USB_D-)"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "/2-MCU/USB_D-"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "/2-MCU/USB_D+"
       }
     ]
   },
